@@ -1,0 +1,12 @@
+{
+  "call_setup_success_rate": {"label": "Call setup success rate", "unit": "%", "direction": "higher_better", "good": 98.5, "watch": 97.5,
+    "meaning": "Share of call attempts that connect. Low values mean users hear failures when they dial."},
+  "drop_call_rate": {"label": "Drop call rate", "unit": "%", "direction": "lower_better", "good": 1.0, "watch": 1.5,
+    "meaning": "Share of calls that end by accident. High values mean calls cut off mid-conversation."},
+  "avg_dl_throughput_mbps": {"label": "Average download speed", "unit": " Mbps", "direction": "higher_better", "good": 50, "watch": 35,
+    "meaning": "How fast data reaches phones on average. Low values mean slow pages and video buffering."},
+  "latency_ms": {"label": "Latency", "unit": " ms", "direction": "lower_better", "good": 45, "watch": 55,
+    "meaning": "Round-trip delay. High values make calls, games and apps feel laggy."},
+  "prb_utilization": {"label": "Radio resource use", "unit": "%", "direction": "lower_better", "good": 65, "watch": 75,
+    "meaning": "How full the radio capacity is. Near the top, speed and call quality tend to drop at busy hours."}
+}
