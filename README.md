@@ -20,8 +20,8 @@ Full report (open in a browser): [samples/report.html](samples/report.html)
 ## Quick start
 
 ```bash
-git clone https://github.com/KhaledDawod88/kpi-explainer-lab
-cd kpi-explainer-lab
+git clone https://github.com/KhaledDawod88/kpistory-lab
+cd kpistory-lab
 python3 src/kpi.py --generate   # optional: regenerate the synthetic data
 python3 src/kpi.py              # writes out/report.html and out/kpi-card.svg
 ```
